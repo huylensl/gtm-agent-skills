@@ -13,6 +13,8 @@ Drop a skill folder into `.claude/skills/` in Claude Code, or paste the prompt a
 | [hook-writer](.claude/skills/hook-writer/SKILL.md) | Writes 3 hooks for a draft: one with a real number, one contrarian, one question. |
 | [number-first](.claude/skills/number-first/SKILL.md) | Finds the hardest checkable number in your work for a draft. Says so when there is none. |
 | [signal-to-pipeline](.claude/skills/signal-to-pipeline/SKILL.md) | Turns a buying signal into pipeline: scores the account against your ICP and drafts one outreach line naming the pain behind it. |
+| [nurture-writer](.claude/skills/nurture-writer/SKILL.md) | Writes one nurture email from what a trial user actually did in the product. Names the wall they hit and the next step. Says skip when they did nothing. |
+| [offline-conversion-matcher](.claude/skills/offline-conversion-matcher/SKILL.md) | Matches a click ID to the company that clicked, scores the account, and pushes the closed-won revenue back to the ad platform it came from. Says skip when it cannot match. |
 
 ## Agent templates
 
