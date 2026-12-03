@@ -30,6 +30,18 @@ Step-by-step procedures your agent loads when it needs to do a job. Drop a skill
 | [campaign-forensics](.claude/skills/campaign-forensics/SKILL.md) | Reads a campaign table, ranks the money-burners by wasted spend, drafts a pause list with evidence lines. Never pauses anything itself. |
 | [creative-char-guard](.claude/skills/creative-char-guard/SKILL.md) | Validates ad copy against platform character limits, banned words, and formatting rules with exact counts. Proposes fixes that pass the same check. |
 | [utm-builder](.claude/skills/utm-builder/SKILL.md) | Builds and audits UTM parameters so every link is attributable. Catches case drift, spaces, one-off sources, and redirect-stripped destinations. |
+| [budget-pacer](.claude/skills/budget-pacer/SKILL.md) | Compares spend to plan with plain pacing math, flags over- and underpacing, runs the runway math, drafts reallocations. Moves nothing without approval. |
+| [cpa-diagnostic](.claude/skills/cpa-diagnostic/SKILL.md) | Diagnoses a cost-per-acquisition spike with a causal checklist before anyone touches a budget. Names the suspect with evidence, drafts one fix. |
+| [search-term-miner](.claude/skills/search-term-miner/SKILL.md) | Mines the search terms report into three lists: winners to add as exact, junk to negative, and the gray zone for a human call. Exact for brand and competitor, phrase for solution terms. |
+| [privacy-safe-measurement](.claude/skills/privacy-safe-measurement/SKILL.md) | Builds measurement that survives signal loss: consented first-party events, conversion APIs, EMQ scoring, and floor-ceiling reporting instead of one fake number. |
+
+**Creators and UGC:**
+
+| Skill | What it does |
+|---|---|
+| [creator-audit](.claude/skills/creator-audit/SKILL.md) | Audits a creator before spend: real audience, real engagement, ICP fit, sponsor history. Scores 0-100, assigns a tier and pay band, says PASS when the flags win. |
+| [ugc-brief-writer](.claude/skills/ugc-brief-writer/SKILL.md) | Writes the creator brief that survives delivery: one goal, three claimable hooks, a five-beat skeleton, a freedom list, and the hard lines with disclosure format. |
+| [ugc-rights-n-usage](.claude/skills/ugc-rights-n-usage/SKILL.md) | Checks what the brand can do with creator content before signature: usage scope, whitelisting grants, duration, territory, AI training clauses, and the renewal cliff. Not legal advice. |
 
 **Leads and attribution:**
 
@@ -39,6 +51,8 @@ Step-by-step procedures your agent loads when it needs to do a job. Drop a skill
 | [signal-to-pipeline](.claude/skills/signal-to-pipeline/SKILL.md) | Turns a buying signal into pipeline: scores the account against your ICP and drafts one outreach line naming the pain behind it. |
 | [nurture-writer](.claude/skills/nurture-writer/SKILL.md) | Writes one nurture email from what a trial user actually did in the product. Names the wall they hit and the next step. Says skip when they did nothing. |
 | [offline-conversion-matcher](.claude/skills/offline-conversion-matcher/SKILL.md) | Matches a click ID to the company that clicked, scores the account, and pushes the closed-won revenue back to the ad platform it came from. Says skip when it cannot match. |
+| [crm-pipeline-reporter](.claude/skills/crm-pipeline-reporter/SKILL.md) | Builds the weekly pipeline report from any CRM or raw export (Salesforce, HubSpot, Marketo, Zoho, Pipedrive, or a spreadsheet). Shows closed, open, at-risk, marketing influence with the attribution rule named, and three decisions. Flags data gaps instead of hiding them. |
+| [attribution-decision-helper](.claude/skills/attribution-decision-helper/SKILL.md) | Turns "which channel produced this" into a decision. Runs the attribution ladder from self-reported through incrementality, shows the range, and picks the cheapest measurement that answers the question. Works with or without a CDP. |
 
 ## Agent templates
 
