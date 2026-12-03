@@ -16,6 +16,15 @@ Drop a skill folder into `.claude/skills/` in Claude Code, or paste the prompt a
 | [nurture-writer](.claude/skills/nurture-writer/SKILL.md) | Writes one nurture email from what a trial user actually did in the product. Names the wall they hit and the next step. Says skip when they did nothing. |
 | [offline-conversion-matcher](.claude/skills/offline-conversion-matcher/SKILL.md) | Matches a click ID to the company that clicked, scores the account, and pushes the closed-won revenue back to the ad platform it came from. Says skip when it cannot match. |
 
+| [campaign-forensics](.claude/skills/campaign-forensics/SKILL.md) | Reads a campaign table, ranks the money-burners by wasted spend, drafts a pause list with evidence lines. Never pauses anything itself. |
+| [creative-char-guard](.claude/skills/creative-char-guard/SKILL.md) | Validates ad copy against platform character limits, banned words, and formatting rules with exact counts. Proposes fixes that pass the same check. |
+| [lead-quality-triage](.claude/skills/lead-quality-triage/SKILL.md) | Separates real companies from junk in raw lead lists (freemail, bots, placeholders, competitors). Outputs the cleaned count and flags misleading reports. |
+| [utm-builder](.claude/skills/utm-builder/SKILL.md) | Builds and audits UTM parameters so every link is attributable. Catches case drift, spaces, one-off sources, and redirect-stripped destinations. |
+
+| [budget-guardian](agent-templates/budget-guardian/) | Watches daily spend against plan, flags over- and underpacing, drafts reallocations. Every change waits for human approval. |
+| [attribution-auditor](agent-templates/attribution-auditor/) | Answers "which campaigns produced pipeline" with floor and ceiling numbers. Refuses single-number attribution that hides uncertainty. |
+| [launch-orchestrator](agent-templates/launch-orchestrator/) | Walks a campaign from brief to PAUSED launch through 4 phases with human gates between each. Validates naming, tags, budgets, and copy programmatically. |
+
 ## Agent templates
 
 One folder per agent. `agent.json` is the control plane: tools, read and write access per tool, human approval points. `instructions.md` is the brain: how the agent thinks, what good looks like, what it never does alone. The core loop needs no application code.
@@ -27,4 +36,13 @@ One folder per agent. `agent.json` is the control plane: tools, read and write a
 | [champion](agent-templates/champion/) | Watches for a champion changing jobs and drafts a congrats note. |
 | [reply-triage](agent-templates/reply-triage/) | Sorts replies on your posts into simple and substantive, drafts replies for the simple ones, holds the rest for you. |
 
+## Playbooks
+
+Longer-form patterns behind the skills and templates:
+
+| Playbook | What it covers |
+|---|---|
+| [The GTM Agent Operating Model](playbooks/gtm-agent-operating-model.md) | The four-layer stack (skills, templates, KB, guardrails), the three access tiers, approval gates, write gateways, and what never to automate. |
+
 Built by Hugh Le ([@hugh_le_gtm](https://x.com/hugh_le_gtm)), building GTM agents at Telnyx.
+

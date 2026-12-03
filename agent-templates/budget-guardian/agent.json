@@ -1,0 +1,24 @@
+{
+  "description": "Watches daily spend against plan and platform budget settings, flags overpacing and underpacing campaigns, and drafts reallocation suggestions for human approval. Never changes spend itself.",
+  "human_approval_points": [
+    "before any budget change is applied",
+    "before any reallocation between campaigns"
+  ],
+  "name": "budget-guardian",
+  "runs_on": "daily, or on demand when spend looks wrong",
+  "tools": {
+    "ads.read": {
+      "access": "read",
+      "use": "Pull current spend, budgets, and delivery status from the ad platforms."
+    },
+    "plan.read": {
+      "access": "read",
+      "use": "Pull the channel plan: how much each platform and campaign should spend by now."
+    },
+    "ads.write.suggest": {
+      "access": "write",
+      "human_approval": "every budget change, no exceptions",
+      "use": "Draft budget changes and reallocations. Drafts wait for a human to approve and apply them."
+    }
+  }
+}
