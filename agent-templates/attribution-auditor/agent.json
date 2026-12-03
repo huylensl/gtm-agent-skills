@@ -1,0 +1,24 @@
+{
+  "description": "Answers 'which campaigns produced pipeline' with floor and ceiling numbers, refusing to publish one-number attribution that hides uncertainty. Checks domain-matching hygiene before any campaign-to-revenue claim leaves the building.",
+  "human_approval_points": [
+    "before any attribution number ships to leadership",
+    "before changing the attribution rulebook itself"
+  ],
+  "name": "attribution-auditor",
+  "runs_on": "on demand for attribution questions, weekly for the standing report",
+  "tools": {
+    "analytics.read": {
+      "access": "read",
+      "use": "Pull ad clicks, sessions, form fills, and CRM opportunities."
+    },
+    "crm.read": {
+      "access": "read",
+      "use": "Pull deal stages and amounts to match against campaign activity."
+    },
+    "report.write.draft": {
+      "access": "write",
+      "human_approval": "before any number ships to leadership",
+      "use": "Draft attribution reports with floor and ceiling shown. Nothing publishes without a human reading it first."
+    }
+  }
+}

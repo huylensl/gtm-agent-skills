@@ -1,0 +1,25 @@
+{
+  "description": "Walks a new campaign from brief to launch through four phases, each ending in a human approval gate. Builds everything PAUSED. Validates naming, tags, budgets, and copy programmatically so nothing ships on vibes.",
+  "human_approval_points": [
+    "end of intake: brief parsed, plan confirmed",
+    "end of build: keywords, budgets, copy validated",
+    "end of launch checklist: settings verified, campaign stays PAUSED until a human flips it live"
+  ],
+  "name": "launch-orchestrator",
+  "runs_on": "when a campaign brief is handed to it",
+  "tools": {
+    "standards.read": {
+      "access": "read",
+      "use": "Load naming conventions, UTM schema, match-type rules, and copy standards."
+    },
+    "ads.read": {
+      "access": "read",
+      "use": "Check for keyword overlap with existing campaigns and pull platform settings."
+    },
+    "ads.write.create": {
+      "access": "write",
+      "human_approval": "campaign is always created PAUSED; going live is a separate human action",
+      "use": "Create the campaign draft: structure, budgets, keywords, ads. Everything lands PAUSED."
+    }
+  }
+}
