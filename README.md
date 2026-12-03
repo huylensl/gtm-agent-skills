@@ -1,4 +1,4 @@
-# Huy's GTM agent skills
+# Hugh's GTM agent skills
 
 Claude Skills and agent templates I use daily to build pipeline and demand gen with AI agents. Free to copy and use.
 
