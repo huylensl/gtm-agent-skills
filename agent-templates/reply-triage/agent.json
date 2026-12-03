@@ -1,1 +1,24 @@
-{"description":"Reads replies on my X posts, sorts simple ones from substantive ones, drafts replies for the simple ones, and holds the substantive ones for a personal reply from Huy.","human_approval_points":["before sending any reply","before treating a substantive comment as simple"],"name":"reply-triage","runs_on":"after a post goes live, on a schedule","tools":{"notes.write":{"access":"write","use":"Log which comments need a personal reply from Huy and why."},"x.read":{"access":"read","use":"Read every reply on my posts and who wrote it."},"x.reply":{"access":"write","human_approval":"before sending any reply","use":"Send an approved reply to a simple comment."}}}
+{
+  "description": "Reads replies on my X posts, sorts simple ones from substantive ones, drafts replies for the simple ones, and holds the substantive ones for a personal reply from Hugh.",
+  "human_approval_points": [
+    "before sending any reply",
+    "before treating a substantive comment as simple"
+  ],
+  "name": "reply-triage",
+  "runs_on": "after a post goes live, on a schedule",
+  "tools": {
+    "notes.write": {
+      "access": "write",
+      "use": "Log which comments need a personal reply from Hugh and why."
+    },
+    "x.read": {
+      "access": "read",
+      "use": "Read every reply on my posts and who wrote it."
+    },
+    "x.reply": {
+      "access": "write",
+      "human_approval": "before sending any reply",
+      "use": "Send an approved reply to a simple comment."
+    }
+  }
+}
